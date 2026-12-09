@@ -1,0 +1,4 @@
+"domaine","seuil_stabilite","seuil_pertes","seuil_biomasse","seuil_nutriments"
+"permissif",0.45,0.3,0.4,0.4
+"central",0.5,0.25,0.5,0.5
+"exigeant",0.55,0.2,0.6,0.6

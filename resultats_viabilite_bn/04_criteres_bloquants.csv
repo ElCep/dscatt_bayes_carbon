@@ -1,0 +1,13 @@
+"domaine","critere","critere_label","n_respecte","n_non_respecte","proportion_respectee"
+"permissif","stabilite","Carbon stability",104782,35186,0.748613968907179
+"permissif","pertes","Limited carbon losses",72335,67633,0.516796696387746
+"permissif","biomasse","Acceptable biomass production",106210,33758,0.75881630086877
+"permissif","nutriments","Sufficient nutrient availability",117600,22368,0.840192043895748
+"central","stabilite","Carbon stability",73890,66078,0.527906378600823
+"central","pertes","Limited carbon losses",58172,81796,0.415609282121628
+"central","biomasse","Acceptable biomass production",94838,45130,0.677569158664838
+"central","nutriments","Sufficient nutrient availability",101610,38358,0.725951646090535
+"exigeant","stabilite","Carbon stability",21461,118507,0.153327903520805
+"exigeant","pertes","Limited carbon losses",43388,96580,0.309985139460448
+"exigeant","biomasse","Acceptable biomass production",84026,55942,0.600322930955647
+"exigeant","nutriments","Sufficient nutrient availability",81596,58372,0.582961819844536

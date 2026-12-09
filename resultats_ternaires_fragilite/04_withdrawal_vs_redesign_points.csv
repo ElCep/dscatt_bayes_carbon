@@ -1,0 +1,11 @@
+"fertilizer","Frequence_parcage_n","Taille_troupeau_parc","Residus_culture","Culture_annuelle","Culture_associée","n_residual_contexts","entree","stable","sortie","central_rate","stringent_rate","mean_performance","strategy_id","strategy_label","point_type","nudge_entree","nudge_stable","nudge_sortie","point_label","label_entree","label_stable","label_sortie"
+"High","Frequent","Petite","laisses","Cereales","bissap",216,0.313290394288332,0.563358727434506,0.123350878277162,0.884259259259259,0.615740740740741,0.85408596920673,"high_reference","High reference","High reference",0.025,0.07,0,"High reference
+C = 88.4%",0.308940999350075,0.578409796743841,0.112649203906084
+"Low","Frequent","Petite","laisses","Cereales","bissap",216,0.174220967971474,0.554788756663085,0.270990275365442,0.435185185185185,0.231481481481481,0.755515017041721,"same_low","Same bundle - Low","Simple withdrawal",0,0.045,0.025,"Same bundle - Low
+C = 43.5%",0.162823334552779,0.560550239872042,0.276626425575179
+"None","Frequent","Petite","laisses","Cereales","bissap",216,0.124203924482341,0.518674278697798,0.357121796819861,0.148148148148148,0.0694444444444444,0.676938535480269,"same_none","Same bundle - None","Simple withdrawal",0,0.005,0.065,"Same bundle - None
+C = 14.8%",0.116078434095646,0.48941521373626,0.394506352168094
+"Low","Frequent","Grande","partiellement_laissepartiellement_laisses","legumineuses","legumineuses",216,0.347179589052215,0.541574034019779,0.111246376928006,0.791666666666667,0.467592592592593,0.824016991834185,"redesigned_low","Redesigned - Low","Coordinated redesign",0.07,0,0,"Redesigned - Low
+C = 79.2%",0.389887466403939,0.506143957027831,0.10396857656823
+"None","Frequent","Grande","laisses","legumineuses","legumineuses",216,0.309852005769584,0.546442605310913,0.143705388919503,0.75462962962963,0.425925925925926,0.797059671421282,"redesigned_none","Redesigned - None","Coordinated redesign",0.035,0,0.02,"Redesigned - None
+C = 75.5%",0.326873939118089,0.517955076124088,0.155170984757823

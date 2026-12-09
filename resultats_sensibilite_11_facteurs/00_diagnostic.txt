@@ -1,0 +1,18 @@
+ANALYSE GLOBALE DE SENSIBILITE
+================================
+Fichier analyse : /home/delaye/Documents/CIRAD/2018/2_DSCATT_Dynamic_carbon/simu_bayesienne/bn_resultats_11_facteurs.csv
+Nombre de configurations : 279936
+Plan factoriel complet attendu : 279936
+
+Variable la plus influente (effet total) : Associated crop ; ST = 0.3452 ; S1 = 0.1745
+Variable la moins influente (effet total) : Soil type ; ST = 0.0196 ; S1 = 0.0048
+Variable la plus dependante des interactions : Annual crop ; ST - S1 = 0.2011
+
+Interpretation :
+- S1 mesure l'effet propre moyen d'une condition initiale.
+- ST mesure son effet propre et toutes ses interactions.
+- Une valeur faible de ST indique une variable peu influente.
+- Un ecart important entre ST et S1 indique un effet contextuel.
+
+Attention : ce classement suppose que toutes les modalites et toutes les combinaisons sont considerees comme equiprobables. Il decrit la sensibilite du reseau aux etats initiaux, pas l'incertitude des tables de probabilites conditionnelles construites par expertise.
+Attention : 1306 probabilite(s) nulle(s) ont necessite un pseudo-compte de 1e-10 pour le classement compositionnel.

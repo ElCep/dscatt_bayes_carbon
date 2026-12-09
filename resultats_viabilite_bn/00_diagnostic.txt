@@ -1,0 +1,20 @@
+Fichier analyse : /home/delaye/Documents/CIRAD/2018/2_DSCATT_Dynamic_carbon/simu_bayesienne/bn_resultats_11_facteurs.csv
+Nombre de configurations : 279 936
+Plan factoriel complet : TRUE
+Nombre attendu selon les modalites : 279 936
+Depenses normales imposees : FALSE
+
+Erreur maximale des sommes de probabilites :
+- carbone : 1.110223e-15
+- production_biomasse : 1.110223e-15
+- biomasse_exportee : 1.110223e-15
+- nutriments_disponibles : 1.110223e-15
+- quantite_intrants : 1.110223e-15
+
+Taille des domaines parmi les scenarios a engrais faible ou nul :
+- permissif : 40.4% (n = 56 582)
+- central : 22.4% (n = 31 403)
+- exigeant : 5.7% (n =  8 040)
+
+Les seuils sont des hypotheses analytiques. Ils doivent etre discutes avec les experts du projet.
+Biomasse_exportee et Quantite_intrants sont conservees comme indicateurs descriptifs, sans etre imposees comme contraintes.

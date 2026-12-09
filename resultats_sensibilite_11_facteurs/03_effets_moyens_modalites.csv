@@ -1,0 +1,106 @@
+"variable","variable_label","level","level_label","output","output_label","mean_probability","delta_from_mean"
+"Culture_annuelle","Annual crop","Cereales","Cereales","entree","Carbon inputs",0.211716747983855,-0.0669339108636419
+"Culture_annuelle","Annual crop","legumineuses","Legumineuses","entree","Carbon inputs",0.264453677247632,-0.0141969815998648
+"Culture_annuelle","Annual crop","maraïchage","Maraïchage","entree","Carbon inputs",0.359781551311003,0.0811308924635066
+"Culture_annuelle","Annual crop","Cereales","Cereales","stable","Carbon stability",0.495140197794987,0.0073799060725388
+"Culture_annuelle","Annual crop","legumineuses","Legumineuses","stable","Carbon stability",0.492228461235162,0.00446816951271334
+"Culture_annuelle","Annual crop","maraïchage","Maraïchage","stable","Carbon stability",0.475912216137196,-0.0118480755852521
+"Culture_annuelle","Annual crop","Cereales","Cereales","sortie","Carbon losses",0.293143054221158,0.0595540047911031
+"Culture_annuelle","Annual crop","legumineuses","Legumineuses","sortie","Carbon losses",0.243317861517206,0.0097288120871514
+"Culture_annuelle","Annual crop","maraïchage","Maraïchage","sortie","Carbon losses",0.1643062325518,-0.0692828168782545
+"Culture_associee","Associated crop","cereales","Cereales","entree","Carbon inputs",0.397809558865751,0.119158900018254
+"Culture_associee","Associated crop","legumineuses","Legumineuses","entree","Carbon inputs",0.333105745940988,0.0544550870934914
+"Culture_associee","Associated crop","bissap","Bissap","entree","Carbon inputs",0.234060679803819,-0.0445899790436783
+"Culture_associee","Associated crop","aucune","Aucune","entree","Carbon inputs",0.149626650779429,-0.129024008068067
+"Culture_associee","Associated crop","cereales","Cereales","stable","Carbon stability",0.463315253566711,-0.0244450381557376
+"Culture_associee","Associated crop","legumineuses","Legumineuses","stable","Carbon stability",0.499379478140883,0.0116191864184345
+"Culture_associee","Associated crop","bissap","Bissap","stable","Carbon stability",0.503788898799915,0.0160286070774664
+"Culture_associee","Associated crop","aucune","Aucune","stable","Carbon stability",0.484557536382285,-0.00320275534016334
+"Culture_associee","Associated crop","cereales","Cereales","sortie","Carbon losses",0.138875187567538,-0.0947138618625167
+"Culture_associee","Associated crop","legumineuses","Legumineuses","sortie","Carbon losses",0.167514775918129,-0.066074273511926
+"Culture_associee","Associated crop","bissap","Bissap","sortie","Carbon losses",0.262150421396267,0.0285613719662119
+"Culture_associee","Associated crop","aucune","Aucune","sortie","Carbon losses",0.365815812838286,0.132226763408231
+"Engrais_mineraux","Mineral fertilizer","Fort","Fort","entree","Carbon inputs",0.377224588435631,0.0985739295881343
+"Engrais_mineraux","Mineral fertilizer","Moyen","Moyen","entree","Carbon inputs",0.332532621653993,0.0538819628064965
+"Engrais_mineraux","Mineral fertilizer","Faible","Faible","entree","Carbon inputs",0.230281534214061,-0.0483691246334363
+"Engrais_mineraux","Mineral fertilizer","Nul","Nul","entree","Carbon inputs",0.174563891086302,-0.104086767761194
+"Engrais_mineraux","Mineral fertilizer","Fort","Fort","stable","Carbon stability",0.488259042010423,0.000498750287974803
+"Engrais_mineraux","Mineral fertilizer","Moyen","Moyen","stable","Carbon stability",0.497092840172595,0.00933254845014658
+"Engrais_mineraux","Mineral fertilizer","Faible","Faible","stable","Carbon stability",0.490776967816536,0.00301667609408773
+"Engrais_mineraux","Mineral fertilizer","Nul","Nul","stable","Carbon stability",0.474912316890239,-0.0128479748322091
+"Engrais_mineraux","Mineral fertilizer","Fort","Fort","sortie","Carbon losses",0.134516369553946,-0.0990726798761091
+"Engrais_mineraux","Mineral fertilizer","Moyen","Moyen","sortie","Carbon losses",0.170374538173412,-0.0632145112566431
+"Engrais_mineraux","Mineral fertilizer","Faible","Faible","sortie","Carbon losses",0.278941497969403,0.0453524485393486
+"Engrais_mineraux","Mineral fertilizer","Nul","Nul","sortie","Carbon losses",0.350523792023458,0.116934742593404
+"Depenses_annuelles","Annual expenses","Exceptionnelles","Exceptionnelles","entree","Carbon inputs",0.225702058919404,-0.0529485999280933
+"Depenses_annuelles","Annual expenses","Normales","Normales","entree","Carbon inputs",0.33159925877559,0.0529485999280933
+"Depenses_annuelles","Annual expenses","Exceptionnelles","Exceptionnelles","stable","Carbon stability",0.493741944410285,0.00598165268783674
+"Depenses_annuelles","Annual expenses","Normales","Normales","stable","Carbon stability",0.481778639034612,-0.00598165268783674
+"Depenses_annuelles","Annual expenses","Exceptionnelles","Exceptionnelles","sortie","Carbon losses",0.280555996670311,0.0469669472402566
+"Depenses_annuelles","Annual expenses","Normales","Normales","sortie","Carbon losses",0.186622102189798,-0.0469669472402566
+"Culture_precedente","Previous crop","cereales","Cereales","entree","Carbon inputs",0.246111751323436,-0.032538907524061
+"Culture_precedente","Previous crop","legumineuses","Legumineuses","entree","Carbon inputs",0.30409365246903,0.0254429936215327
+"Culture_precedente","Previous crop","jachere","Jachere","entree","Carbon inputs",0.290596302575588,0.0119456437280912
+"Culture_precedente","Previous crop","maraichage","Maraichage","entree","Carbon inputs",0.273800929021934,-0.00484972982556287
+"Culture_precedente","Previous crop","cereales","Cereales","stable","Carbon stability",0.485695480147146,-0.00206481157530225
+"Culture_precedente","Previous crop","legumineuses","Legumineuses","stable","Carbon stability",0.48821448230393,0.00045419058148144
+"Culture_precedente","Previous crop","jachere","Jachere","stable","Carbon stability",0.488672371907417,0.000912080184968578
+"Culture_precedente","Previous crop","maraichage","Maraichage","stable","Carbon stability",0.488458832531301,0.000698540808852233
+"Culture_precedente","Previous crop","cereales","Cereales","sortie","Carbon losses",0.268192768529418,0.0346037190993633
+"Culture_precedente","Previous crop","legumineuses","Legumineuses","sortie","Carbon losses",0.207691865227041,-0.0258971842030141
+"Culture_precedente","Previous crop","jachere","Jachere","sortie","Carbon losses",0.220731325516995,-0.0128577239130598
+"Culture_precedente","Previous crop","maraichage","Maraichage","sortie","Carbon losses",0.237740238446765,0.00415118901671066
+"Densite_arbre","Tree density","Forte","Forte","entree","Carbon inputs",0.325791860927323,0.0471412020798266
+"Densite_arbre","Tree density","Moyenne","Moyenne","entree","Carbon inputs",0.272779594495692,-0.00587106435180534
+"Densite_arbre","Tree density","Faible","Faible","entree","Carbon inputs",0.237380521119476,-0.0412701377280213
+"Densite_arbre","Tree density","Forte","Forte","stable","Carbon stability",0.488486131210357,0.000725839487908775
+"Densite_arbre","Tree density","Moyenne","Moyenne","stable","Carbon stability",0.48885488735805,0.00109459563560199
+"Densite_arbre","Tree density","Faible","Faible","stable","Carbon stability",0.485939856598938,-0.00182043512351077
+"Densite_arbre","Tree density","Forte","Forte","sortie","Carbon losses",0.185722007862319,-0.0478670415677354
+"Densite_arbre","Tree density","Moyenne","Moyenne","sortie","Carbon losses",0.238365518146258,0.00477646871620335
+"Densite_arbre","Tree density","Faible","Faible","sortie","Carbon losses",0.276679622281587,0.0430905728515321
+"Embouche_bovine","Cattle fattening","zero","Zero","entree","Carbon inputs",0.337345627912945,0.0586949690654484
+"Embouche_bovine","Cattle fattening","Une","Une","entree","Carbon inputs",0.252754391503901,-0.0258962673435953
+"Embouche_bovine","Cattle fattening","supp_2","Supp 2","entree","Carbon inputs",0.245851957125644,-0.0327987017218531
+"Embouche_bovine","Cattle fattening","zero","Zero","stable","Carbon stability",0.475656563142682,-0.0121037285797664
+"Embouche_bovine","Cattle fattening","Une","Une","stable","Carbon stability",0.487439729697003,-0.000320562025445614
+"Embouche_bovine","Cattle fattening","supp_2","Supp 2","stable","Carbon stability",0.50018458232766,0.0124242906052121
+"Embouche_bovine","Cattle fattening","zero","Zero","sortie","Carbon losses",0.186997808944373,-0.0465912404856819
+"Embouche_bovine","Cattle fattening","Une","Une","sortie","Carbon losses",0.259805878799096,0.026216829369041
+"Embouche_bovine","Cattle fattening","supp_2","Supp 2","sortie","Carbon losses",0.253963460546696,0.020374411116641
+"Residus_culture","Crop residues","laisses","Retained","entree","Carbon inputs",0.323484779004345,0.0448341201568481
+"Residus_culture","Crop residues","partiellement_laissepartiellement_laisses","Partially retained","entree","Carbon inputs",0.279413716637888,0.000763057790391597
+"Residus_culture","Crop residues","exportes","Exported","entree","Carbon inputs",0.233053480900257,-0.0455971779472396
+"Residus_culture","Crop residues","laisses","Retained","stable","Carbon stability",0.490043007124995,0.0022827154025461
+"Residus_culture","Crop residues","partiellement_laissepartiellement_laisses","Partially retained","stable","Carbon stability",0.490493323368838,0.00273303164638933
+"Residus_culture","Crop residues","exportes","Exported","stable","Carbon stability",0.482744544673513,-0.00501574704893543
+"Residus_culture","Crop residues","laisses","Retained","sortie","Carbon losses",0.186472213870661,-0.0471168355593941
+"Residus_culture","Crop residues","partiellement_laissepartiellement_laisses","Partially retained","sortie","Carbon losses",0.230092959993274,-0.00349608943678087
+"Residus_culture","Crop residues","exportes","Exported","sortie","Carbon losses",0.28420197442623,0.050612924996175
+"Frequence_parcage_n","Penning frequency","Frequent","Frequent","entree","Carbon inputs",0.324104144253086,0.0454534854055896
+"Frequence_parcage_n","Penning frequency","Rare","Rare","entree","Carbon inputs",0.280982446846702,0.00233178799920553
+"Frequence_parcage_n","Penning frequency","Jamais","Never","entree","Carbon inputs",0.230865385442702,-0.0477852734047951
+"Frequence_parcage_n","Penning frequency","Frequent","Frequent","stable","Carbon stability",0.492722840703146,0.00496254898069803
+"Frequence_parcage_n","Penning frequency","Rare","Rare","stable","Carbon stability",0.488951641110966,0.00119134938851789
+"Frequence_parcage_n","Penning frequency","Jamais","Never","stable","Carbon stability",0.481606393353233,-0.00615389836921593
+"Frequence_parcage_n","Penning frequency","Frequent","Frequent","sortie","Carbon losses",0.183173015043767,-0.0504160343862876
+"Frequence_parcage_n","Penning frequency","Rare","Rare","sortie","Carbon losses",0.230065912042331,-0.00352313738772339
+"Frequence_parcage_n","Penning frequency","Jamais","Never","sortie","Carbon losses",0.287528221204066,0.0539391717740111
+"Taille_troupeau_parc","Penned herd size","Grande","Large","entree","Carbon inputs",0.324104144253086,0.0454534854055896
+"Taille_troupeau_parc","Penned herd size","Moyenne","Medium","entree","Carbon inputs",0.280982446846702,0.00233178799920553
+"Taille_troupeau_parc","Penned herd size","Petite","Small","entree","Carbon inputs",0.230865385442702,-0.0477852734047951
+"Taille_troupeau_parc","Penned herd size","Grande","Large","stable","Carbon stability",0.492722840703146,0.00496254898069803
+"Taille_troupeau_parc","Penned herd size","Moyenne","Medium","stable","Carbon stability",0.488951641110966,0.00119134938851789
+"Taille_troupeau_parc","Penned herd size","Petite","Small","stable","Carbon stability",0.481606393353233,-0.00615389836921593
+"Taille_troupeau_parc","Penned herd size","Grande","Large","sortie","Carbon losses",0.183173015043767,-0.0504160343862876
+"Taille_troupeau_parc","Penned herd size","Moyenne","Medium","sortie","Carbon losses",0.230065912042331,-0.00352313738772339
+"Taille_troupeau_parc","Penned herd size","Petite","Small","sortie","Carbon losses",0.287528221204066,0.0539391717740111
+"Type_sol","Soil type","dior","Dior","entree","Carbon inputs",0.25769620244924,-0.0209544563982573
+"Type_sol","Soil type","dekk","Dekk","entree","Carbon inputs",0.289127887046625,0.0104772281991286
+"Type_sol","Soil type","dekk_dior","Dekk-Dior","entree","Carbon inputs",0.289127887046625,0.0104772281991286
+"Type_sol","Soil type","dior","Dior","stable","Carbon stability",0.487475754646937,-0.000284537075511238
+"Type_sol","Soil type","dekk","Dekk","stable","Carbon stability",0.487902560260204,0.000142268537755619
+"Type_sol","Soil type","dekk_dior","Dekk-Dior","stable","Carbon stability",0.487902560260204,0.000142268537755619
+"Type_sol","Soil type","dior","Dior","sortie","Carbon losses",0.254828042903823,0.0212389934737685
+"Type_sol","Soil type","dekk","Dekk","sortie","Carbon losses",0.22296955269317,-0.0106194967368842
+"Type_sol","Soil type","dekk_dior","Dekk-Dior","sortie","Carbon losses",0.22296955269317,-0.0106194967368842
