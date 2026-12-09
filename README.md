@@ -55,6 +55,19 @@ For analysis of an existing simulation CSV, neither rSMILE nor its license is re
 
 Open a terminal in the directory containing the scripts and the XDSL file.
 
+### Preparing the simulation datasets
+
+To comply with GitHub file size limits, the large simulation datasets are distributed as gzip-compressed CSV files. Before running the analysis scripts, decompress the datasets using:
+
+```
+gzip -dk bn_resultats_11_facteurs.csv.gz
+gzip -dk resultats_viabilite_bn/01_scenarios_classes_suffisance.csv.gz
+```
+
+Alternatively, compressed CSV files can be read directly in R using read.csv().
+
+Compression is lossless and does not affect the numerical results or their reproducibility.
+
 ### Option A — Run everything
 
 ```bash
